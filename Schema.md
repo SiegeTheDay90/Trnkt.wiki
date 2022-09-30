@@ -25,6 +25,24 @@
 | `name`               | string    | not null                       |
 | `description`        | text      | not null                       |
 | `seller_id`          | integer   | not null, indexed, foreign key |
+| `store_id`           | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `seller_id` references `users`
++ index on `seller_id`
++ `belongs_to seller`
++ `store_id` references `stores`
++ index on `store_id`
++ `belongs_to store`
+
+## `stores`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
+| `description`        | text      | not null                       |
+| `seller_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -45,4 +63,19 @@
 + `product_id` references `products`
 + index on `[:product_id, :user_id], unique: true`
 + `belongs_to product`
++ `belongs_to user`
+
+## `follows`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `store_id`        | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `store_id` references `stores`
++ index on `[:store_id, :user_id], unique: true`
++ `belongs_to store`
 + `belongs_to user`
