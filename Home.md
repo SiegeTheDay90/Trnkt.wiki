@@ -1,6 +1,6 @@
-Welcome to the Trinket wiki!
+Welcome to the TrnkT wiki!
 
-# Trinket Design Documents
+# TrnkT Design Documents
 
 [Trinket Live]()
 
