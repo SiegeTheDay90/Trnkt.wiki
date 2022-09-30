@@ -24,6 +24,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
 | `description`        | text      | not null                       |
+| `price      `        | float     | not null                       |
 | `seller_id`          | integer   | not null, indexed, foreign key |
 | `store_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -78,4 +79,15 @@
 + `store_id` references `stores`
 + index on `[:store_id, :user_id], unique: true`
 + `belongs_to store`
++ `belongs_to user`
+
+## `carts`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
 + `belongs_to user`
