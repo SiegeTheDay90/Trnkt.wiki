@@ -1,0 +1,48 @@
+#Database Schema
+
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `is_seller`       | boolean   | not null                  |         
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
++ `has_many likes`
++ `has_one cart`
+  
+## `products`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
+| `description`        | text      | not null                       |
+| `seller_id`          | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `seller_id` references `users`
++ index on `seller_id`
++ `belongs_to seller`
+  
+## `likes`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `product_id`      | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `product_id` references `products`
++ index on `[:product_id, :user_id], unique: true`
++ `belongs_to product`
++ `belongs_to user`
