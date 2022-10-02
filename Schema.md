@@ -56,29 +56,31 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `product_id`      | integer   | not null, indexed, foreign key |             
+| `likeable_id`     | integer   | not null, indexed, foreign key |           
+| `likeable_type`   | string    | not null, indexed              |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `product_id` references `products`
-+ index on `[:product_id, :user_id], unique: true`
-+ `belongs_to product`
++ `likeable_id` references `product_id` or `store_id`
++ index on `[:likeable_id, :likeable_type, :user_id], unique: true`
++ `belongs_to likeable`
 + `belongs_to user`
 
-## `follows`
+## `reviews`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `store_id`        | integer   | not null, indexed, foreign key |             
+| `reviewable_id`   | integer   | not null, indexed, foreign key |           
+| `reviewable_type` | string    | not null, indexed              |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `store_id` references `stores`
-+ index on `[:store_id, :user_id], unique: true`
-+ `belongs_to store`
++ `reviewable_id` references `product_id` or `store_id`
++ index on `[:reviewable_id, :reviewable_type, :user_id], unique: true`
++ `belongs_to reviewable`
 + `belongs_to user`
 
 ## `carts`
