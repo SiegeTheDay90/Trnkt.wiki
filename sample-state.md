@@ -1,4 +1,4 @@
-```js
+```json
 {
     "entities": {
 
@@ -82,4 +82,5 @@
         "sessionErrors": [],
         "postErrors": []
     }
-  }```
+  }
+```
