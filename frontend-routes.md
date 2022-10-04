@@ -3,11 +3,11 @@
   + `Splash`
 + `/login`
   + `SessionForm`
++ `/signup`
+  + `SessionForm`
 + `/search?`
   + `ProductIndex`
     + `ProductIndexItem`
-+ `/signup`
-  + `SessionForm`
 + `/store/:storeId`
   + `StoreShow`
     + `ProductIndex`
