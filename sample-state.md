@@ -73,10 +73,6 @@
       }
     },
 
-    "ui": {
-        "modalOpen" : true
-    },
-
     "errors" : {
         "userErrors": [],
         "sessionErrors": [],
