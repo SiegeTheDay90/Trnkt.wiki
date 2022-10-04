@@ -19,6 +19,6 @@
   + `ReviewIndex`
     + `ReviewIndexItem`
 + `/users/:userId`
-  + `ProfileComponent`
+  + `UserShow`
   + `ReviewIndex`
     + `ReviewIndexItem`
