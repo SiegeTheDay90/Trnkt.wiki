@@ -16,3 +16,14 @@
 * `POST /api/products` - Create a new product, save its information in the database
 * `PATCH /api/products/:productId` - Update information of an existing product
 * `DELETE /api/products/:productId` - Remove a product from the database
+
+### `reviews`
+* `GET /api/reviews?` - Returns reviews matching a given criteria
+* `GET /api/reviews/:reviewId` - Returns a review object
+* `POST /api/reviews` - Create a new review, save its information in the database
+* `PATCH /api/reviews/:reviewId` - Update information of an existing review
+* `DELETE /api/reviews/:reviewId` - Remove a review from the database
+
+### `likes`
+* `POST /api/likes` - Like a product or store
+* `DELETE /api/likes/:id - Remove a like
