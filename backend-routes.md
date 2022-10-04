@@ -10,6 +10,13 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
+### `shops`
+* `GET /api/shops` - Returns shops matching a given criteria
+* `GET /api/shops/:shopId` - Returns a shop object
+* `POST /api/shops` - Create a new shop, save its information in the database
+* `PATCH /api/shops/:shopId` - Update information of an existing shop
+* `DELETE /api/shops/:shopId` - Remove a shop from the database
+
 ### `products`
 * `GET /api/products` - Returns products matching a given criteria
 * `GET /api/products/:productId` - Returns a product object
