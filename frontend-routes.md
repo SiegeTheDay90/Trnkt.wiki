@@ -12,6 +12,10 @@
   + `StoreShow`
     + `ProductIndex`
       + `ProductIndexItem`
+    + `ReviewIndex`
++ `/product/:productId`
+  + `ProductShow`
+  + `ReviewIndex`
 + `/users/:userId`
   + `ProfileComponent`
   + `ReviewIndex`
