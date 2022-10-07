@@ -1,12 +1,6 @@
 ```json
 {
-    "session": {
-      "currentUser": {
-          "id": 1,
-          "username": "DemoUser",
-          "email": "Demo@email.com"
-          }      
-      },
+    "session": { "currentUserId": 1 },
 
     "entities": {
       "users": {
