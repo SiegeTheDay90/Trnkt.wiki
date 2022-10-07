@@ -5,9 +5,6 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/search?`
-  + `ProductIndex`
-    + `ProductIndexItem`
 + `/store/:storeId`
   + `StoreShow`
     + `ProductIndex`
