@@ -9,7 +9,6 @@
       },
 
     "entities": {
-
       "users": {
         "3": {
           "id": 3,
