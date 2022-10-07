@@ -85,10 +85,15 @@
       }
     },
 
+    "ui" : {
+        
+    },
+
     "errors" : {
         "userErrors": [],
         "sessionErrors": [],
         "postErrors": []
     }
   }
+
 ```
