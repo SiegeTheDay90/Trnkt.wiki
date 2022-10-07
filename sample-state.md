@@ -12,8 +12,13 @@
       "users": {
         "3": {
           "id": 3,
-          "username": "TrnkTman1",
-          "email": "user@email.com"
+          "username": "TrnkTman3",
+          "email": "user3@email.com"
+          },
+        "4": {
+          "id": 4,
+          "username": "TrnkTwoman4",
+          "email": "user4@email.com"
           }
       },
 
