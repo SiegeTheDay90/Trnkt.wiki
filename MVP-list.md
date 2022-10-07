@@ -7,6 +7,7 @@ Trinket, an Etsy clone, is a eCommerce application that allows users to buy and 
 ### 2. New account creation, login, and guest/demo login
 
 ### 3. Store Show Page
+* This
 
 ### 4. Product Show Page
 
