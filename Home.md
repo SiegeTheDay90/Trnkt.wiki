@@ -2,7 +2,7 @@ Welcome to the TrnkT wiki!
 
 # TrnkT Design Documents
 
-[Trinket Live]()
+[Trinket Live](https://trnkt-2022.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
