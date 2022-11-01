@@ -1,8 +1,8 @@
-Welcome to the TrnkT wiki!
+Welcome to the Trnkt wiki!
 
-# TrnkT Design Documents
+# Trnkt Design Documents
 
-[Trinket Live](https://trnkt-2022.herokuapp.com/)
+[Trnkt Live](https://trnkt-2022.herokuapp.com/)
 
 + [Schema](schema)
 + [Sample State](sample-state)
